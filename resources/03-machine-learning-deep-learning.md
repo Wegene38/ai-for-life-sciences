@@ -7,6 +7,9 @@
 | 资源 | 形式 | 说明 |
 |---|---|---|
 | ⭐ [An Introduction to Statistical Learning with Python（ISLP）](https://www.statlearning.com/) | 📖📹💻 | 统计学习最佳入门，免费 PDF + Python 实验 |
+| 🆕 [ISLP Python 实验 Notebook](https://github.com/intro-stat-learning/ISLP_labs) | 💻 | ISLP 每章配套的 Jupyter Notebook，可在 Colab 中直接打开（先 `pip install ISLP`） |
+| 🆕 [The Elements of Statistical Learning（ESL）](https://web.stanford.edu/~hastie/Papers/ESLII.pdf) | 📖 | ISLP 的进阶版，作者提供免费 PDF；第 7 章讲模型评估与选择，7.10.2 节“错误与正确的交叉验证”必读 |
+| 🆕 [MLU-Explain](https://mlu-explain.github.io/) | 交互 | Amazon 机器学习大学的交互式图解文章，例如偏差-方差权衡（拖动滑块调节 LOESS 平滑度和 KNN 的 k） |
 | ⭐🇨🇳 [李宏毅 机器学习 2021](https://speech.ee.ntu.edu.tw/~hylee/ml/2021-spring.php) | 🎓📹 | 最受欢迎的中文 ML / DL 课程，含作业 |
 | 🇨🇳 [李宏毅深度学习教程（“苹果书”，Datawhale）](https://github.com/datawhalechina/leedl-tutorial) | 📖 | 基于李宏毅课程整理的教材，免费 PDF |
 | 🇨🇳 [南瓜书（《机器学习》公式推导）](https://github.com/datawhalechina/pumpkin-book) | 📖 | 周志华“西瓜书”的公式详解 |

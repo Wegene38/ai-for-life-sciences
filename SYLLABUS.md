@@ -72,7 +72,7 @@
 | 025 | 假设检验、p 值与多重检验（FDR） | MSMB 第 6 章；ISLP 第 13 章 | [✅](daily/2026-11/day025-2026-11-28.md) |
 | 026 | 信息论：熵、交叉熵、KL 散度 | 损失函数从哪里来；Murphy《Probabilistic ML》信息论一章 | [✅](daily/2026-11/day026-2026-11-29.md) |
 | 027 | 偏差-方差、过拟合与模型选择 | ISLP 第 2、5 章 | [✅](daily/2026-11/day027-2026-11-30.md) |
-| 028 | 🔁 周复盘 ④：用模拟实验理解统计陷阱 | 模拟多重检验假阳性、小样本过拟合 | ⏳ |
+| 028 | 🔁 周复盘 ④：用模拟实验理解统计陷阱 | 模拟多重检验假阳性、小样本过拟合 | [✅](daily/2026-12/day028-2026-12-01.md) |
 
 ### 第 5 周 · 生命科学与生物信息速成
 > 主资源：[OpenStax Biology 2e](https://openstax.org/details/books/biology-2e)、[生物信息学：导论与方法（北大）](https://www.coursera.org/learn/sheng-wu-xin-xi-xue)、[Rosalind](https://rosalind.info/)

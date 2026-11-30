@@ -52,3 +52,9 @@
 | [Data Analysis for the Life Sciences](https://genomicsclass.github.io/book/) | 📖💻 | Irizarry & Love 著，基因组数据统计分析（R） |
 | [An Introduction to Statistical Learning（ISLP）](https://www.statlearning.com/) | 📖 | 第 13 章“多重检验”讲得很清楚（全书见 03 篇） |
 | [Probabilistic Machine Learning（Kevin Murphy）](https://probml.github.io/pml-book/) | 📖 | 进阶参考书，免费 PDF；第 4 章统计、第 6 章信息论 |
+| 🆕 [Introduction to Probability（Blitzstein & Hwang）](http://probabilitybook.net/) | 📖 | Stat 110 配套教材第 2 版，可免费在线阅读（不可下载）；第 2 章条件概率，第 3–4 章二项、泊松、负二项等分布 |
+| 🆕 [3Blue1Brown：概率专题](https://www.3blue1brown.com/topics/probability) | 📹 | 贝叶斯定理的几何直觉、医学检测悖论（贝叶斯因子）、二项分布与“概率的概率” |
+| 🆕 [Statistics Done Wrong（Alex Reinhart）](https://www.statisticsdonewrong.com/) | 📖 | 免费在线（CC BY），短章节讲统计功效不足、基础比率谬误、重复使用数据、研究者自由度等常见错误 |
+| 🆕 [Why Most Published Research Findings Are False](https://doi.org/10.1371/journal.pmed.0020124) | 📄 | Ioannidis 2005，PLoS Medicine 开放获取：用阳性预测值的框架说明低功效、偏倚和多重检验的后果 |
+| 🆕 [Visual Information Theory（Christopher Olah）](https://colah.github.io/posts/2015-09-Visual-Information/) | 博客 | 用图解释编码长度、熵、交叉熵、KL 散度与互信息 |
+| 🆕 [3Blue1Brown：Solving Wordle using information theory](https://www.3blue1brown.com/lessons/wordle) | 📹 | 用猜词游戏讲比特与熵：一次猜测的期望信息量 |

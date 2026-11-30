@@ -2,6 +2,14 @@
 
 每日笔记的更新记录见 git 历史和 [daily/README.md](daily/README.md)。这里记录资源库、路线和维护流程的变化。
 
+## 2026-12-01
+
+- 第 4 周资源维护：
+  - [01 编程与数学基础](resources/01-programming-math.md)：概率、统计与信息论部分补充 Introduction to Probability（Blitzstein & Hwang）免费在线版、3Blue1Brown 概率专题、Statistics Done Wrong、Ioannidis 2005、Visual Information Theory 和 3Blue1Brown 的 Wordle 信息论一课。
+  - [03 机器学习与深度学习](resources/03-machine-learning-deep-learning.md)：新增 ISLP Python 实验 Notebook、ESL 免费 PDF 和 MLU-Explain 交互式文章。
+- 新建 [frontier/2026-12.md](frontier/2026-12.md) 和 daily/2026-12/ 目录。
+- 链接检查：仓库中引用的 94 个 GitHub 仓库（含本次新增的 ISLP_labs）全部可以访问，未发现失效链接。
+
 ## 2026-11-24
 
 - 第 3 周资源维护：
