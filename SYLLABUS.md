@@ -80,7 +80,7 @@
 | Day | 主题 | 学习要点 / 资源 | 笔记 |
 |---|---|---|---|
 | 029 | 中心法则、基因组与基因调控 | OpenStax Biology 2e 分子生物学相关章节；MIT 7.00x 选看 | [✅](daily/2026-12/day029-2026-12-02.md) |
-| 030 | 测序技术与组学数据 | NGS、RNA-seq、ATAC-seq、单细胞测序；HBC Training 入门 | ⏳ |
+| 030 | 测序技术与组学数据 | NGS、RNA-seq、ATAC-seq、单细胞测序；HBC Training 入门 | [✅](daily/2026-12/day030-2026-12-03.md) |
 | 031 | 蛋白质：序列、结构与功能 | 四级结构、折叠、结构域；PDB-101 | ⏳ |
 | 032 | 小分子与药物研发流程 | 靶点 → 苗头 → 先导 → 候选；ADMET；TeachOpenCADD T001–T002 | ⏳ |
 | 033 | 序列比对与进化：动态规划、BLAST、MSA | Bioinformatics Algorithms 第 5 章；北大生物信息学课程比对单元 | ⏳ |
