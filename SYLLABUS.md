@@ -83,7 +83,7 @@
 | 030 | 测序技术与组学数据 | NGS、RNA-seq、ATAC-seq、单细胞测序；HBC Training 入门 | [✅](daily/2026-12/day030-2026-12-03.md) |
 | 031 | 蛋白质：序列、结构与功能 | 四级结构、折叠、结构域；PDB-101 | [✅](daily/2026-12/day031-2026-12-04.md) |
 | 032 | 小分子与药物研发流程 | 靶点 → 苗头 → 先导 → 候选；ADMET；TeachOpenCADD T001–T002 | [✅](daily/2026-12/day032-2026-12-05.md) |
-| 033 | 序列比对与进化：动态规划、BLAST、MSA | Bioinformatics Algorithms 第 5 章；北大生物信息学课程比对单元 | ⏳ |
+| 033 | 序列比对与进化：动态规划、BLAST、MSA | Bioinformatics Algorithms 第 5 章；北大生物信息学课程比对单元 | [✅](daily/2026-12/day033-2026-12-06.md) |
 | 034 | 核心数据库与文件格式 | NCBI/Ensembl/UniProt/PDB/ChEMBL/GEO；FASTA/BAM/VCF/mmCIF/SMILES/h5ad | ⏳ |
 | 035 | 🔁 周复盘 ⑤：Rosalind 刷题 + 数据获取脚本 | 完成 5 道 Rosalind；写脚本从 UniProt/PDB/ChEMBL 取数据 | ⏳ |
 
