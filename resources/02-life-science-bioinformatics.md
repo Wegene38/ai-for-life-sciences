@@ -50,3 +50,13 @@
 | 🇨🇳 [国家基因组科学数据中心（NGDC）](https://ngdc.cncb.ac.cn/) | 国内组学数据汇交与共享平台 |
 
 更多数据集与基准见 [11 数据、基准与竞赛](11-data-benchmarks-competitions.md)。
+
+## 编程访问（API）🆕
+
+大多数数据库都提供 REST API，可以用脚本按编号或条件批量取数据。做法与礼仪见 [Day 035](../daily/2026-12/day035-2026-12-08.md)（缓存、限速、重试、分页、记录版本）。
+
+| 资源 | 内容 |
+|---|---|
+| 🆕 [UniProt：REST API 查询](https://www.uniprot.org/help/api_queries) | URL 结构、查询语法、返回字段与格式，以及用 `Link` 头分页 |
+| 🆕 [RCSB PDB Data API](https://data.rcsb.org/) | 按 entry、polymer_entity 等层次取结构元数据；另有 GraphQL 接口 |
+| 🆕 [ChEMBL Data Web Services](https://chembl.gitbook.io/chembl-interface-documentation/web-services/chembl-data-web-services) | molecule、target、activity 等资源的过滤与分页（`limit` 最大 1000） |

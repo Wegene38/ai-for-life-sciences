@@ -2,6 +2,12 @@
 
 每日笔记的更新记录见 git 历史和 [daily/README.md](daily/README.md)。这里记录资源库、路线和维护流程的变化。
 
+## 2026-12-08
+
+- 第 5 周资源维护：
+  - [02 生命科学与生物信息学](resources/02-life-science-bioinformatics.md)：新增「编程访问（API）」小节，收录 UniProt REST API 查询帮助、RCSB PDB Data API、ChEMBL Data Web Services 三份文档（均已核实），配合 Day 035 的数据获取脚本项目。
+- 链接检查：仓库中引用的 96 个 GitHub 仓库全部可以访问，未发现失效链接。
+
 ## 2026-12-01
 
 - 第 4 周资源维护：

@@ -85,7 +85,7 @@
 | 032 | 小分子与药物研发流程 | 靶点 → 苗头 → 先导 → 候选；ADMET；TeachOpenCADD T001–T002 | [✅](daily/2026-12/day032-2026-12-05.md) |
 | 033 | 序列比对与进化：动态规划、BLAST、MSA | Bioinformatics Algorithms 第 5 章；北大生物信息学课程比对单元 | [✅](daily/2026-12/day033-2026-12-06.md) |
 | 034 | 核心数据库与文件格式 | NCBI/Ensembl/UniProt/PDB/ChEMBL/GEO；FASTA/BAM/VCF/mmCIF/SMILES/h5ad | [✅](daily/2026-12/day034-2026-12-07.md) |
-| 035 | 🔁 周复盘 ⑤：Rosalind 刷题 + 数据获取脚本 | 完成 5 道 Rosalind；写脚本从 UniProt/PDB/ChEMBL 取数据 | ⏳ |
+| 035 | 🔁 周复盘 ⑤：Rosalind 刷题 + 数据获取脚本 | 完成 5 道 Rosalind；写脚本从 UniProt/PDB/ChEMBL 取数据 | [✅](daily/2026-12/day035-2026-12-08.md) |
 
 ## 阶段 2 · 机器学习与深度学习核心
 
