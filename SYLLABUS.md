@@ -95,7 +95,7 @@
 | Day | 主题 | 学习要点 / 资源 | 笔记 |
 |---|---|---|---|
 | 036 | 机器学习概览与数据划分 | 训练/验证/测试；Google ML Crash Course；ISLP 第 2 章 | [✅](daily/2026-12/day036-2026-12-09.md) |
-| 037 | 线性回归与正则化 | Ridge / Lasso / Elastic Net；ISLP 第 3、6 章 | ⏳ |
+| 037 | 线性回归与正则化 | Ridge / Lasso / Elastic Net；ISLP 第 3、6 章 | [✅](daily/2026-12/day037-2026-12-10.md) |
 | 038 | 逻辑回归与分类评估 | 混淆矩阵、ROC-AUC、PR-AUC、类别不平衡；ISLP 第 4 章 | ⏳ |
 | 039 | 交叉验证、超参数搜索与 Pipeline | ISLP 第 5 章；scikit-learn Pipeline 与 GridSearchCV | ⏳ |
 | 040 | 生物数据的数据泄漏与合理划分 | 同源序列、分子骨架、时间、患者级划分；Chicco《Ten quick tips for ML in computational biology》 | ⏳ |
