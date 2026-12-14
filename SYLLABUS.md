@@ -100,7 +100,7 @@
 | 039 | 交叉验证、超参数搜索与 Pipeline | ISLP 第 5 章；scikit-learn Pipeline 与 GridSearchCV | [✅](daily/2026-12/day039-2026-12-12.md) |
 | 040 | 生物数据的数据泄漏与合理划分 | 同源序列、分子骨架、时间、患者级划分；Chicco《Ten quick tips for ML in computational biology》 | [✅](daily/2026-12/day040-2026-12-13.md) |
 | 041 | 特征工程：k-mer、one-hot、分子指纹 | 序列与分子的经典特征；RDKit Morgan 指纹 | [✅](daily/2026-12/day041-2026-12-14.md) |
-| 042 | 🔁 周复盘 ⑥：表达谱肿瘤亚型分类 | 完整 scikit-learn 流程 + 合理的交叉验证 | ⏳ |
+| 042 | 🔁 周复盘 ⑥：表达谱肿瘤亚型分类 | 完整 scikit-learn 流程 + 合理的交叉验证 | [✅](daily/2026-12/day042-2026-12-15.md) |
 
 ### 第 7 周 · 机器学习 II：树模型、核方法与无监督
 > 主资源：[ISLP](https://www.statlearning.com/)、[Interpretable ML](https://christophm.github.io/interpretable-ml-book/)、[sc-best-practices](https://www.sc-best-practices.org/)

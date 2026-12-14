@@ -17,6 +17,7 @@
 | [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) | 🎓 | 短小精悍，多语言 |
 | [Stanford CS229 Machine Learning](https://cs229.stanford.edu/) | 🎓 | 讲义推导扎实 |
 | [scikit-learn 用户指南](https://scikit-learn.org/stable/user_guide.html) | 📖 | 算法说明 + 最佳实践 |
+| 🆕 [scikit-learn：常见陷阱与推荐做法](https://scikit-learn.org/stable/common_pitfalls.html) | 📖 | 官方指南：数据泄漏、先划分再预处理、特征选择泄漏、用 Pipeline 防泄漏、`random_state` 复现——本周 Day 039–040 最佳实践的权威总结 |
 | [Kaggle Learn](https://www.kaggle.com/learn) | 🎓💻 | 免费微课程，浏览器内练习 |
 | [Interpretable Machine Learning（Christoph Molnar）](https://christophm.github.io/interpretable-ml-book/) | 📖 | 可解释性方法全面梳理 |
 | [Ten quick tips for machine learning in computational biology](https://doi.org/10.1186/s13040-017-0155-3) | 📄 | Chicco 2017：生物数据上做 ML 的常见坑 |

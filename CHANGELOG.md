@@ -2,6 +2,12 @@
 
 每日笔记的更新记录见 git 历史和 [daily/README.md](daily/README.md)。这里记录资源库、路线和维护流程的变化。
 
+## 2026-12-15
+
+- 第 6 周资源维护：
+  - [03 机器学习与深度学习](resources/03-machine-learning-deep-learning.md)：新增 scikit-learn 官方《常见陷阱与推荐做法》（Common pitfalls and recommended practices），正好覆盖本周 Day 039–040 的交叉验证、数据泄漏与 Pipeline 主题。
+- 链接检查：抽查 03 节引用的 GitHub 仓库（ISLP_labs、leedl-tutorial、pumpkin-book、thorough-pytorch、nanoGPT）均可访问；其中 leedl-tutorial 的 README 位于 `docs/` 子目录，仓库链接本身正常，无需修改。
+
 ## 2026-12-08
 
 - 第 5 周资源维护：
