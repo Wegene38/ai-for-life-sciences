@@ -108,7 +108,7 @@
 | Day | 主题 | 学习要点 / 资源 | 笔记 |
 |---|---|---|---|
 | 043 | 决策树、随机森林与梯度提升 | ISLP 第 8 章；XGBoost / LightGBM 实践要点 | [✅](daily/2026-12/day043-2026-12-16.md) |
-| 044 | 支持向量机与核方法 | ISLP 第 9 章；序列核、图核的思想 | ⏳ |
+| 044 | 支持向量机与核方法 | ISLP 第 9 章；序列核、图核的思想 | [✅](daily/2026-12/day044-2026-12-17.md) |
 | 045 | 聚类：k-means、层次聚类、Leiden | ISLP 第 12 章；sc-best-practices 聚类一章 | ⏳ |
 | 046 | 降维可视化：PCA、t-SNE、UMAP 的正确解读 | Chari & Pachter《The specious art of single-cell genomics》 | ⏳ |
 | 047 | 可解释性：特征重要性、SHAP、部分依赖 | Molnar《Interpretable Machine Learning》 | ⏳ |
