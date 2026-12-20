@@ -112,7 +112,7 @@
 | 045 | 聚类：k-means、层次聚类、Leiden | ISLP 第 12 章；sc-best-practices 聚类一章 | [✅](daily/2026-12/day045-2026-12-18.md) |
 | 046 | 降维可视化：PCA、t-SNE、UMAP 的正确解读 | Chari & Pachter《The specious art of single-cell genomics》 | [✅](daily/2026-12/day046-2026-12-19.md) |
 | 047 | 可解释性：特征重要性、SHAP、部分依赖 | Molnar《Interpretable Machine Learning》 | [✅](daily/2026-12/day047-2026-12-20.md) |
-| 048 | 隐马尔可夫模型与序列标注 | Bioinformatics Algorithms 第 10 章；基因预测与 CpG 岛 | ⏳ |
+| 048 | 隐马尔可夫模型与序列标注 | Bioinformatics Algorithms 第 10 章；基因预测与 CpG 岛 | [✅](daily/2026-12/day048-2026-12-21.md) |
 | 049 | 🔁 周复盘 ⑦：完整 ML 小比赛 | EDA → 基线 → 调参 → 误差分析 → 报告 | ⏳ |
 
 ### 第 8 周 · 深度学习 I：神经网络与 PyTorch
