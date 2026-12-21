@@ -2,6 +2,12 @@
 
 每日笔记的更新记录见 git 历史和 [daily/README.md](daily/README.md)。这里记录资源库、路线和维护流程的变化。
 
+## 2026-12-22
+
+- 第 7 周资源维护：
+  - [03 机器学习与深度学习](resources/03-machine-learning-deep-learning.md)：新增三份本周用到并核实的免费资源——SHAP 官方文档（配合 Day 047 可解释性）、Distill《How to Use t-SNE Effectively》与 Google PAIR《Understanding UMAP》（两份降维可视化的交互式解读，配合 Day 046）；并给 Molnar《Interpretable Machine Learning》补注第 3 版的相关章节。
+- 链接检查：本周 03 节新增与引用的外部链接（statlearning.com、christophm.github.io、scikit-learn.org、shap.readthedocs.io、distill.pub、pair-code.github.io）均经网络搜索核实、指向官方页面、格式正确。
+
 ## 2026-12-15
 
 - 第 6 周资源维护：

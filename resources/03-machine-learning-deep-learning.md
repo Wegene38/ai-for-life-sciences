@@ -19,7 +19,10 @@
 | [scikit-learn 用户指南](https://scikit-learn.org/stable/user_guide.html) | 📖 | 算法说明 + 最佳实践 |
 | 🆕 [scikit-learn：常见陷阱与推荐做法](https://scikit-learn.org/stable/common_pitfalls.html) | 📖 | 官方指南：数据泄漏、先划分再预处理、特征选择泄漏、用 Pipeline 防泄漏、`random_state` 复现——本周 Day 039–040 最佳实践的权威总结 |
 | [Kaggle Learn](https://www.kaggle.com/learn) | 🎓💻 | 免费微课程，浏览器内练习 |
-| [Interpretable Machine Learning（Christoph Molnar）](https://christophm.github.io/interpretable-ml-book/) | 📖 | 可解释性方法全面梳理 |
+| [Interpretable Machine Learning（Christoph Molnar）](https://christophm.github.io/interpretable-ml-book/) | 📖 | 可解释性方法全面梳理；第 3 版（2025）含 Permutation Feature Importance、Partial Dependence Plot、SHAP 等章节 |
+| 🆕 [SHAP 官方文档](https://shap.readthedocs.io/en/latest/) | 📖💻 | 用 Shapley 值解释模型预测：入门教程 + `TreeExplainer` 等用法，可加性与全局/局部解释（配合 Day 047） |
+| 🆕 [Distill：How to Use t-SNE Effectively](https://distill.pub/2016/misread-tsne/) | 交互 | 交互式演示 t-SNE 的陷阱：perplexity 的影响、簇大小/簇间距离不可读、噪声会显得像结构（配合 Day 046） |
+| 🆕 [Google PAIR：Understanding UMAP](https://pair-code.github.io/understanding-umap/) | 交互 | 交互式理解 UMAP 的 `n_neighbors`/`min_dist`，以及它与 t-SNE 的异同（配合 Day 046） |
 | [Ten quick tips for machine learning in computational biology](https://doi.org/10.1186/s13040-017-0155-3) | 📄 | Chicco 2017：生物数据上做 ML 的常见坑 |
 
 ## 深度学习
