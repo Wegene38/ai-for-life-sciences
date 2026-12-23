@@ -121,7 +121,7 @@
 | Day | 主题 | 学习要点 / 资源 | 笔记 |
 |---|---|---|---|
 | 050 | 从感知机到多层感知机 | UDL 第 3–4 章；d2l 第 4 章 4.1–4.3 | [✅](daily/2026-12/day050-2026-12-23.md) |
-| 051 | 反向传播与计算图 | UDL 第 7 章；d2l 4.7；3Blue1Brown 神经网络系列 | ⏳ |
+| 051 | 反向传播与计算图 | UDL 第 7 章；d2l 4.7；3Blue1Brown 神经网络系列 | [✅](daily/2026-12/day051-2026-12-24.md) |
 | 052 | PyTorch 基础：Tensor、Dataset、训练循环 | PyTorch “Learn the Basics”；learnpytorch.io | ⏳ |
 | 053 | 优化器与训练技巧 | SGD/动量/Adam、学习率调度、初始化；UDL 第 6 章；d2l 第 11 章 | ⏳ |
 | 054 | 正则化与泛化 | Dropout、BatchNorm/LayerNorm、权重衰减、早停；UDL 第 9 章 | ⏳ |
