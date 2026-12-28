@@ -44,6 +44,9 @@
 | [A Recipe for Training Neural Networks](https://karpathy.github.io/2019/04/25/recipe/) | 博客 | Karpathy 的训练调试经验 |
 | [Neuromatch Academy：Deep Learning](https://deeplearning.neuromatch.io/) | 🎓💻 | 带 Colab 的完整课程材料（材料免费，暑期课程本身收费） |
 | [A Gentle Introduction to Conformal Prediction](https://arxiv.org/abs/2107.07511) | 📄 | 不确定性量化入门教程 |
+| 🆕 [TensorFlow Playground](https://playground.tensorflow.org/) | 交互 | 浏览器里拖拽搭一个小神经网络，直观感受隐藏层、激活函数、学习率如何影响决策边界（配合 Day 050） |
+| 🆕 [Deep Learning（Goodfellow, Bengio & Courville）](https://www.deeplearningbook.org/) | 📖 | 经典教材，免费在线阅读；第 7 章 Regularization 系统讲解各类正则化（配合 Day 054） |
+| 🆕 [PyTorch 文档：Reproducibility](https://pytorch.org/docs/stable/notes/randomness.html) | 📖 | 随机源、确定性算法与可复现设置的官方说明（配合 Day 055） |
 
 ## Transformer 与大语言模型
 

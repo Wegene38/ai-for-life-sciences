@@ -2,6 +2,12 @@
 
 每日笔记的更新记录见 git 历史和 [daily/README.md](daily/README.md)。这里记录资源库、路线和维护流程的变化。
 
+## 2026-12-29
+
+- 第 8 周资源维护：
+  - [03 机器学习与深度学习](resources/03-machine-learning-deep-learning.md)：新增三份本周用到并核实的免费资源——TensorFlow Playground（交互式理解隐藏层/激活/学习率，配合 Day 050）、Goodfellow《Deep Learning》免费电子书（第 7 章正则化，配合 Day 054）、PyTorch 官方 Reproducibility 文档（随机源与确定性设置，配合 Day 055）。
+- 链接检查：本周新增链接（playground.tensorflow.org、deeplearningbook.org、pytorch.org/docs）均经核实、指向官方页面、格式正确；03 节深度学习小节原有链接（d2l、udlbook、learnpytorch.io、PyTorch 教程等）本周引用时均可访问。
+
 ## 2026-12-22
 
 - 第 7 周资源维护：

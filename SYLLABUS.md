@@ -126,7 +126,7 @@
 | 053 | 优化器与训练技巧 | SGD/动量/Adam、学习率调度、初始化；UDL 第 6 章；d2l 第 11 章 | [✅](daily/2026-12/day053-2026-12-26.md) |
 | 054 | 正则化与泛化 | Dropout、BatchNorm/LayerNorm、权重衰减、早停；UDL 第 9 章 | [✅](daily/2026-12/day054-2026-12-27.md) |
 | 055 | 深度学习实验管理与复现 | GPU、混合精度、日志、随机种子；Karpathy《A Recipe for Training Neural Networks》 | [✅](daily/2026-12/day055-2026-12-28.md) |
-| 056 | 🔁 周复盘 ⑧：PyTorch 从零写 MLP 预测分子性质 | 指纹 → MLP；与随机森林对比 | ⏳ |
+| 056 | 🔁 周复盘 ⑧：PyTorch 从零写 MLP 预测分子性质 | 指纹 → MLP；与随机森林对比 | [✅](daily/2026-12/day056-2026-12-29.md) |
 
 ### 第 9 周 · 深度学习 II：卷积网络与可解释性
 > 主资源：[d2l](https://zh.d2l.ai/)、[UDL](https://udlbook.github.io/udlbook/)、[A primer on deep learning in genomics](https://github.com/abidlabs/deep-learning-genomics-primer)
