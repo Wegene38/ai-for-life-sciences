@@ -135,7 +135,7 @@
 |---|---|---|---|
 | 057 | 卷积神经网络原理 | 卷积、池化、感受野；d2l 第 6 章；CS231n 笔记 | [✅](daily/2026-12/day057-2026-12-30.md) |
 | 058 | 现代 CNN：ResNet、空洞卷积、U-Net | d2l 第 7 章；UDL 第 10–11 章 | [✅](daily/2026-12/day058-2026-12-31.md) |
-| 059 | 1D CNN 读 DNA：基序检测 | Zou et al. 2019 primer 及其 Colab | ⏳ |
+| 059 | 1D CNN 读 DNA：基序检测 | Zou et al. 2019 primer 及其 Colab | [✅](daily/2027-01/day059-2027-01-01.md) |
 | 060 | 解释深度模型：显著图、Integrated Gradients | Captum 教程；in silico 突变扫描 | ⏳ |
 | 061 | 迁移学习与预训练模型微调 | d2l 13.2；冻结、微调、领域偏移 | ⏳ |
 | 062 | 不确定性估计与校准 | 深度集成、MC Dropout、共形预测（Angelopoulos & Bates 教程） | ⏳ |
